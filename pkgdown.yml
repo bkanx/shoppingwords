@@ -3,7 +3,7 @@ pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
   shoppingwords_tutorial: shoppingwords_tutorial.html
-last_built: 2026-12-15T19:14Z
+last_built: 2026-12-15T19:16Z
 urls:
   reference: https://bkanx.github.io/shoppingwords/reference
   article: https://bkanx.github.io/shoppingwords/articles
